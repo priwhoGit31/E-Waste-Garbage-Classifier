@@ -1,4 +1,3 @@
-# E-WASTE GARBAGE CLASSIFIER MODEL
 # E-Waste Classification Using EfficientNetV2B0
 
 ## Project Overview
